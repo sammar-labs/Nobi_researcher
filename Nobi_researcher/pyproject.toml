@@ -1,0 +1,23 @@
+[project]
+name = "nobi-researcher"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "curl-cffi>=0.18.0",
+    "fpdf>=1.7.2",
+    "langchain>=1.7.1",
+    "langchain-openai>=1.8.11",
+    "markdown>=3.11.5",
+    "requests>=2.34.2",
+    "wikipedia-api>=0.17.0",
+]
+
+[project.scripts]
+nobi-researcher = "nobi_researcher:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
