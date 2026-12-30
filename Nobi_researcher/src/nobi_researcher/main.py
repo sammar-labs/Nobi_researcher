@@ -1,7 +1,16 @@
 from pathlib import Path
+import sys
+from pathlib import Path
+
+# Add the 'src' directory to sys.path so 'nobi_researcher' can be imported
+SRC_DIR = Path(__file__).resolve().parents[1]
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
+
+from nobi_researcher.openrouter_engine import FreeRouter
 
 import streamlit as st
-from nobi_researcher.openrouter_engine import FreeRouter
+ 
 from nobi_researcher.analyzer_agent import run_research_agent
 from nobi_researcher.pdf_maker_agent import save_report_as_pdf
 
